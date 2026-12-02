@@ -1,6 +1,6 @@
 # pstorm
 
-Fast and lightweight HTTP/DNS fuzzing tool written in Python.
+Fast, lightweight and extremely fast HTTP/DNS fuzzing tool written in Python.
 
 ## Features
 
