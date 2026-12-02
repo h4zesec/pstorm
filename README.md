@@ -16,9 +16,10 @@ Fast and lightweight HTTP/DNS fuzzing tool written in Python.
 
 ## Installation
 
-```bash
-git clone https://github.com/h4zesec/pstorm.git
-cd pstorm
+python & pip is required
 
-pip install -r requirements.txt
+```bash
+$ git clone https://github.com/h4zesec/pstorm.git
+$ cd pstorm
+$ pip install -r requirements.txt
 ```
